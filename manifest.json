@@ -1,0 +1,44 @@
+
+{
+  "id": "com.magicgrafik.control.v1",
+  "name": "MAGIC GRAFIK – Business Control Center",
+  "short_name": "MagicControl",
+  "description": "Système de gestion professionnelle premium exclusif pour MAGIC GRAFIK. Permet la gestion complète des clients, le suivi des revenus, la gestion du portfolio et la génération automatisée de tickets de paiement pour WhatsApp.",
+  "lang": "fr-FR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3503/3503930.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3503/3503930.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3503/3503930.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3503/3503930.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tableau de bord Magic Grafik"
+    }
+  ]
+}
